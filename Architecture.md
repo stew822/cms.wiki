@@ -9,13 +9,17 @@ https://github.com/sangria-graphql/sangria-subscriptions-example
 
 **How do you perform time-based queries? **
 **What types of queries are there?**
-1) "what is the current state of my database?" - GraphQL
-   or, "what is the current answer to this query?" - GraphQL
-2) "what was the state of my database at point X?" - GraphQL
-   or, "what was the answer to this query at point X?" - GraphQL
-   however this requires knowing the state of all affected objects at point X, which means
-   calculating a projection for all of those affected objects at point X.
-3) "how has this particular object changed over time?" - event stream
+1) "what is the current state of my database?"
+   or, "what is the current answer to this query?"
+   
+   GraphQL query on current projection
+2) "what was the state of my database at point X?"
+   or, "what was the answer to this query at point X?"
+   
+    GraphQL query on projection of affected objects at point X
+3) "how has this particular object changed over time?"
+
+    Projection on event stream
 4) "how did this particular field, in this particular object, change over time?"
 5) "how did this particular field, in all objects, change over time?"
 6) "how many new objects did we get over time?"
